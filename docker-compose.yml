@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: coupons-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: couponsdb
+      POSTGRES_USER: couponsuser
+      POSTGRES_PASSWORD: secret123
+    ports:
+      - "5432:5432"
+    volumes:
+      - coupons_data:/var/lib/postgresql/data
+
+volumes:
+  coupons_data:

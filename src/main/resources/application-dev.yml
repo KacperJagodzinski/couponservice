@@ -1,0 +1,3 @@
+app:
+  geolocation:
+    provider: mock
